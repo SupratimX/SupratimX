@@ -2,13 +2,15 @@
 
 <!-- ===================== ANIMATED WAVE HEADER ===================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=210&section=header&text=Supratim%20Gogoi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Full-Stack%20Developer%20%7C%20Problem%20Solver%20%7C%20Builder&descAlignY=56&descAlign=50" width="100%" alt="Supratim Gogoi Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=200&section=header&text=Supratim%20Gogoi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Problem%20Solver%20%7C%20Builder&descAlignY=55&descAlign=50" width="100%" alt="Supratim Gogoi Header" />
 
-<!-- ===================== ANIMATED TYPING TAGLINE ===================== -->
+<!-- ===================== ANIMATED TYPING NAME/TAGLINE ===================== -->
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=120&lines=Hi+there%2C+I'm+Supratim+Gogoi+%F0%9F%91%8B;BTech+CSE+%E2%80%A2+AI+%26+Full-Stack+Builder+%F0%9F%9A%80;Turning+Ideas+into+Intelligent+Software+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=130&lines=Hi+there%2C+I'm+Supratim+Gogoi+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile+%F0%9F%9A%80;I+build+things+with+code." alt="Typing SVG" />
 </a>
+
+<br/>
 
 <!-- ===================== SOCIAL BADGES ===================== -->
 
