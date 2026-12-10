@@ -58,12 +58,12 @@
 
 <div align="center">
 
-![](https://img.shields.io/badge/-Languages-06B6D4?style=for-the-badge)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![Languages](https://img.shields.io/badge/-Languages-06B6D4?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 </div>
 
@@ -101,10 +101,11 @@
 
 <div align="center">
 
-<!-- This renders once you set up the GitHub Action described in SETUP_INSTRUCTIONS.md -->
-
-<img src="https://raw.githubusercontent.com/SupratimX/SupratimX/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="snake animation" />
-<img src="https://raw.githubusercontent.com/SupratimX/SupratimX/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SupratimX/SupratimX/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SupratimX/SupratimX/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/SupratimX/SupratimX/output/github-contribution-grid-snake-dark.svg" />
+</picture>
 
 </div>
 
@@ -112,14 +113,17 @@
 
 ## 🚀 Projects
 
-|    | Project                                                                                    | Description                                                                                                                | Tech Stack                       |
-| -- | ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
-| 🔹 | **[ISEA-Phase3-TezpurUniversity-ComputerNetwork](https://github.com/SupratimX/ISEA-Phase3-TezpurUniversity-ComputerNetwork)** | Internship project and work related to computer networking, concepts, practical implementation and learning.               | `Computer Networks`              |
-| 🔹 | **[AI Content Recommender](https://github.com/SupratimX/ai-content-recommender)**          | AI-based content recommendation system designed to recommend relevant content using intelligent recommendation techniques. | `Python` `AI` `Machine Learning` |
-| 🔹 | **[Music Popularity Project](https://github.com/SupratimX/music-popularity-project)**      | Machine learning project focused on analysing music data and predicting music popularity.                                  | `Python` `Machine Learning`      |
-| 🔹 | **[MuMu OS](https://github.com/SupratimX/mumu-os)**                                        | Personal operating-system/software project exploring system-level development and software concepts.                       | `HTML` `CSS` `JavaScript`        |
-| 🔹 | **[Eternal Archive](https://github.com/SupratimX/eternal-archive)** 🔒                     | Private personal repository for preserving and organizing personal projects, resources and memories.                       | `Private`                        |
-| 🔹 | **[SupratimX Profile](https://github.com/SupratimX/SupratimX)**                            | The repository powering this GitHub profile README, animations and profile customization.                                  | `Markdown` `GitHub`              |
+|    | Project | Description | Tech Stack |
+| -- | ------- | ----------- | ---------- |
+| 🔹 | **[NextX](https://github.com/SupratimX/NextX)** | Python project focused on building next-generation software tools and workflows. | `Python` |
+| 🔹 | **[SchemeSetu](https://github.com/SupratimX/SchemeSetu)** | JavaScript web platform designed to help users discover and navigate schemes seamlessly. | `JavaScript` |
+| 🔹 | **[Smart-Scan-strategy-for-Electronic-Warfare](https://github.com/SupratimX/Smart-Scan-strategy-for-Electronic-Warfare)** | Interactive web project exploring smart scan strategies for electronic warfare systems. | `HTML` |
+| 🔹 | **[ISEA-Phase3-TezpurUniversity-ComputerNetwork](https://github.com/SupratimX/ISEA-Phase3-TezpurUniversity-ComputerNetwork)** | 2nd Summer Internship project covering computer networking concepts and practical implementations. | `Python` `Computer Networks` |
+| 🔹 | **[ai-content-recommender](https://github.com/SupratimX/ai-content-recommender)** | AI-based content recommendation system designed to suggest relevant content intelligently. | `Python` `AI` `Machine Learning` |
+| 🔹 | **[music-popularity-project](https://github.com/SupratimX/music-popularity-project)** | Machine learning project focused on analyzing music data and predicting track popularity. | `Python` `Machine Learning` |
+| 🔹 | **mumu-os** 🔒 | Something special for someone special — a personal interactive web project. | `HTML` `Private` |
+| 🔹 | **eternal-archive** 🔒 | Interactive anniversary web experience featuring a virtual hug engine, 4-theme switcher, care center, and infinite waterfall. | `HTML` `Private` |
+| 🔹 | **[SupratimX](https://github.com/SupratimX/SupratimX)** | The repository powering this GitHub profile README, stats, and custom snake animation. | `Markdown` `GitHub Actions` |
 
 ---
 
@@ -127,7 +131,7 @@
 
 ### 💬 Random Dev Quote
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)
+![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 </div>
 
