@@ -2,11 +2,15 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # runs once a day (midnight UTC)
-  workflow_dispatch: {}    # lets you trigger it manually too
+    - cron: "0 */12 * * *" # runs twice a day (00:00 and 12:00 UTC)
+  workflow_dispatch: {}    # allows manual trigger from the Actions tab
   push:
     branches:
       - main
+
+concurrency:
+  group: snake-animation
+  cancel-in-progress: true
 
 jobs:
   generate:
@@ -14,15 +18,16 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     steps:
-      - name: Generate the snake game from GitHub contribution grid
+      - name: Generate Tokyo Night & Indigo-Cyan Snake Animations
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#6366F1&color_dots=#ebedf0,#cffafe,#67e8f9,#06b6d4,#6366f1
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#06B6D4&color_dots=#161b22,#1e2a4a,#3730a3,#4f46e5,#06B6D4
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#06B6D4&color_dots=#161b22,#2e1065,#4f46e5,#818cf8,#22d3ee
+            dist/github-contribution-grid-snake-ocean.gif?color_snake=#f43f5e&color_dots=#0f172a,#1e293b,#0e7490,#06b6d4,#67e8f9&color_background=#0f172a
 
-      - name: Push snake svg to the "output" branch
+      - name: Deploy Snake Assets to Output Branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
